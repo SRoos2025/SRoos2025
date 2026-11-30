@@ -1,4 +1,5 @@
 ## Hi there 👋
+My name is Sanne Roos, and I am a PhD student at UMC Utrecht
 
 <!--
 **SRoos2025/SRoos2025** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
